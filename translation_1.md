@@ -14,13 +14,13 @@ Ein Understatement. Denn seit Minuten wirft der Experte des Stockholmer Nobelkom
 
 ## La frase chiave della conferenza stampa
 
-La frase chiave della conferenza stampa chiude dopo 12 minuti
+La frase chiave della conferenza stampa arriva dopo 12 minuti
 
 "Potrebbe sembrare forse un po astratto " disse li il fisico 
 Göran Johansson della Technischen Hochschule Chalmers in Göteborg.
 
 
-un Understatement. Perche sono minuti che l'esperto di stoccolma dellla comissione dei premi nomebel parla con terminologia tecnica, che lasciano indietro gli spettatori senza uno percorso di studio di fisica perplessi. 
+un Understatement. Perche sono minuti che l'esperto di stoccolma della comissione dei premi nomebel parla con terminologia tecnica, che lasciano indietro gli spettatori senza uno percorso di studio di fisica perplessi. 
 ---
 
 ## Ein undankbarer Job
@@ -39,17 +39,30 @@ Ma Göran Johansson ha questo martedi a mezzogiorno ange un lavoro ingrato.
 
 lui deve spiegare il premio nobel di fisica della fisica di quest'anno, senza menzionare l'ovvio per gli esperti della materia.
 
-La regale accademia delle scienze 
+La regale accademia delle scienze premia i lavori preliminare di una tecnologia che, da un lato potrenne prmuovere la scienza dei materiale, l'intelligenza artificiale e altri campi di ricerca, ma allo stesso tempo il potrebbe essere il decodificatore piu potente al mondo.
 
+E quindi non solo e' promossa da grippi digitali come google, ma anche dalle armate e dai servizi segreti 
 
 
 ---
 
 ## Die Rede ist vom Quantencomputer
 
+
 Seit Jahren investieren **Regierungen, Risikokapitalgeber und Konzerne** Milliarden in die futuristischen Maschinen.
 Sollten aus den heutigen Laborprototypen in zehn oder zwanzig Jahren vollwertige Supercomputer werden,
 könnten sie einige ausgewählte Rechenaufgaben deutlich schneller ausführen als herkömmliche Exemplare.
+
+
+
+## il viaggio del compputer quantistico
+Da anni governi capitali a rischio e corporazioni investono in queste macchine future.
+dovebbero questi esperimenti di laboratorio in 10 o 20 anni diventere dei completi supercomputers,
+potremmo fare alcune di questi calcoli significativamente piu veloci respetto alle compie esemplari
+
+
+
+
 
 ---
 
