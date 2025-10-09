@@ -1,4 +1,4 @@
-
+de
 
 # Nobelpreis für Physik: Ein Nobelpreis für die Vorarbeiten zur Datenapokalypse
 
@@ -18,6 +18,7 @@ La frase chiave della conferenza stampa arriva dopo 12 minuti
 
 "Potrebbe sembrare forse un po astratto " disse li il fisico 
 Göran Johansson della Technischen Hochschule Chalmers in Göteborg.
+
 
 
 un Understatement. Perche sono minuti che l'esperto di stoccolma della comissione dei premi nomebel parla con terminologia tecnica, che lasciano indietro gli spettatori senza uno percorso di studio di fisica perplessi. 
@@ -58,10 +59,7 @@ könnten sie einige ausgewählte Rechenaufgaben deutlich schneller ausführen al
 ## il viaggio del compputer quantistico
 Da anni governi capitali a rischio e corporazioni investono in queste macchine future.
 dovebbero questi esperimenti di laboratorio in 10 o 20 anni diventere dei completi supercomputers,
-potremmo fare alcune di questi calcoli significativamente piu veloci respetto alle compie esemplari
-
-
-
+potremmo fare alcune di questi calcoli significativamente piu veloci respetto ai metodi convenzionali
 
 
 ---
@@ -71,6 +69,8 @@ potremmo fare alcune di questi calcoli significativamente piu veloci respetto al
 Eine dieser Aufgaben ist das **Faktorisieren großer Primzahlen**
 („Welche Zahlen muss man miteinander multiplizieren, um 23.456.789 zu erhalten?“).
 
+
+
 Es ist die Basis des heute gängigsten **Verschlüsselungsverfahrens im Internet**.
 Sicherheitsexperten warnen daher: Sobald der erste vollwertige Quantencomputer da ist, droht eine Art **Datenapokalypse**,
 von Behörden und Cyberexperten **Q-Day** genannt.
@@ -78,6 +78,11 @@ von Behörden und Cyberexperten **Q-Day** genannt.
 Alle E-Mails und Banküberweisungen seit Beginn des Internetzeitalters,
 sofern ein Geheimdienst sie abgefangen und in verschlüsselter Form gespeichert hat,
 könnten dann einsehbar werden – **mit unkalkulierbaren Folgen.**
+
+uno di questi proble e' la fattorizzazione di granid numeri primi.
+quali numeri bisogna 
+
+
 
 ---
 
