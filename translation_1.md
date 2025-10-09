@@ -79,8 +79,16 @@ Alle E-Mails und Banküberweisungen seit Beginn des Internetzeitalters,
 sofern ein Geheimdienst sie abgefangen und in verschlüsselter Form gespeichert hat,
 könnten dann einsehbar werden – **mit unkalkulierbaren Folgen.**
 
+
 uno di questi proble e' la fattorizzazione di granid numeri primi.
-quali numeri bisogna 
+quali numeri bisogna moltiplicare l'uno co l'altro per ricevere 23.456.789
+
+Questa e' la base dei piu comuni procedure di crittografia in internet.
+Un esperto di sicurezza ci ravvisa: Non appena i primi ci saranno i primi computer quantistici completi, ci minaccera un tipo di apocalisse dei dati.
+da parte delle autorita' e dagli espeti informatici viene chiamato Q-Day.
+
+Tutte le email e i bonifici bancari dall'inizio dellinternt, 
+se venissero intercettati da i servizi segreti in forma critografata e memorizzati, potrebbero questi diventare visibili con consequenze imprevedibili
 
 
 
