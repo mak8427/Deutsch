@@ -18,9 +18,6 @@ La frase chiave della conferenza stampa arriva dopo 12 minuti
 
 "Potrebbe sembrare forse un po astratto " disse li il fisico 
 Göran Johansson della Technischen Hochschule Chalmers in Göteborg.
-
-
-
 un Understatement. Perche sono minuti che l'esperto di stoccolma della comissione dei premi nomebel parla con terminologia tecnica, che lasciano indietro gli spettatori senza uno percorso di studio di fisica perplessi. 
 ---
 
@@ -99,6 +96,9 @@ se venissero intercettati da i servizi segreti in forma critografata e memorizza
 In diesem Newsletter weisen wir auf neue *„Nur eine Frage“*-Podcast-Folgen hin.
 Zudem erhalten Sie ergänzendes Material zu den Gesprächen – wie Videos oder Texte.
 
+
+in questa Newsletter vi segnaliamo nuovi episodi di "Solo una domanda"
+alla quale riceverete materiale complementare al parlato come video o testo.
 ---
 
 ## Blick in die Quantenwelt
